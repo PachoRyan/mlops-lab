@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/RyanO/Downloads/MLOps-Lab/mlops-lab/notebooks/mlruns/0/bf6ce31b7e554b24b98e707a0fa38d43/artifacts
+end_time: 1781926709856
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bf6ce31b7e554b24b98e707a0fa38d43
+run_name: HistGradientBoosting
+run_uuid: bf6ce31b7e554b24b98e707a0fa38d43
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781926686187
+status: 3
+tags: []
+user_id: RyanO

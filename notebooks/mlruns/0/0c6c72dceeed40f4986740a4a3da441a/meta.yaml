@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/RyanO/Downloads/MLOps-Lab/mlops-lab/notebooks/mlruns/0/0c6c72dceeed40f4986740a4a3da441a/artifacts
+end_time: 1781926709865
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0c6c72dceeed40f4986740a4a3da441a
+run_name: model_comparison
+run_uuid: 0c6c72dceeed40f4986740a4a3da441a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781926622761
+status: 3
+tags: []
+user_id: RyanO

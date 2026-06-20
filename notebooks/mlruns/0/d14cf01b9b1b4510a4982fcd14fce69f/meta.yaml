@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/RyanO/Downloads/MLOps-Lab/mlops-lab/notebooks/mlruns/0/d14cf01b9b1b4510a4982fcd14fce69f/artifacts
+end_time: 1781926668144
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d14cf01b9b1b4510a4982fcd14fce69f
+run_name: RandomForest
+run_uuid: d14cf01b9b1b4510a4982fcd14fce69f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781926633050
+status: 3
+tags: []
+user_id: RyanO

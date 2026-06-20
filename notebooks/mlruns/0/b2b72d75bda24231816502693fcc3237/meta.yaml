@@ -1,0 +1,15 @@
+artifact_uri: file:///c:/Users/RyanO/Downloads/MLOps-Lab/mlops-lab/notebooks/mlruns/0/b2b72d75bda24231816502693fcc3237/artifacts
+end_time: 1781926633040
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b2b72d75bda24231816502693fcc3237
+run_name: LinearRegression
+run_uuid: b2b72d75bda24231816502693fcc3237
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781926622894
+status: 3
+tags: []
+user_id: RyanO
